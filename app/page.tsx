@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import Image from "next/image";
+import PhotoGallery from "./components/PhotoGallery";
 
 const imageDirectory = path.join(process.cwd(), "public", "images");
 
@@ -171,28 +172,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="photo-grid">
-            {photos.map((photo, index) => (
-              <a
-                className="photo-card"
-                href={`/images/${encodeURIComponent(photo)}`}
-                target="_blank"
-                rel="noreferrer"
-                key={photo}
-                aria-label={`View project photograph ${index + 1}`}
-              >
-                <div className="photo-frame">
-                  <Image
-                    src={`/images/${encodeURIComponent(photo)}`}
-                    alt={`Parker Welding project ${index + 1}`}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw"
-                    priority={index < 3}
-                  />
-                </div>
-              </a>
-            ))}
-          </div>
+          <PhotoGallery photos={photos} />
         </section>
 
         {/* ABOUT */}

@@ -1,4 +1,3 @@
-
 import fs from "node:fs";
 import path from "node:path";
 import Image from "next/image";
@@ -30,12 +29,6 @@ const capabilities = [
   },
   {
     number: "03",
-    title: "Machining",
-    description:
-      "CNC and manual machining, milling, turning, and custom part production for components that require accurate dimensions and dependable fit.",
-  },
-  {
-    number: "04",
     title: "Repairs & Custom Builds",
     description:
       "Equipment repairs, trailer and vehicle modifications, machinery projects, and practical solutions for specialized applications.",
@@ -65,7 +58,7 @@ export default function Home() {
         <section className="intro-section">
           <div className="section-kicker">
             <span className="kicker-line" />
-            WELDING · MACHINING · FABRICATION
+            WELDING · FABRICATION · CUSTOM BUILDS
           </div>
 
           <h1>
@@ -75,7 +68,7 @@ export default function Home() {
           </h1>
 
           <p className="intro-lead">
-            Welding, machining, fabrication, and custom metalwork.
+            Welding, fabrication, repairs, and custom metalwork.
           </p>
 
           <div className="intro-copy">
@@ -84,17 +77,17 @@ export default function Home() {
               projects of all sizes and levels of complexity. From
               straightforward repairs and modifications to custom components,
               specialized fabrication, and complete equipment builds, the shop
-              brings together a broad range of skills to get the work done.
+              brings together hands-on skills to get the work done.
             </p>
 
             <p>
-              With experience across welding, machining, and fabrication,
-              Parker Welding can approach a project from multiple directions.
-              Whether a job calls for a single replacement part, a structural
-              assembly, a modified piece of equipment, or something built from
-              the ground up, the focus remains on understanding the
-              requirements and producing work that serves its intended
-              purpose.
+              With experience across welding, fabrication, and practical
+              problem-solving, Parker Welding can approach a project from
+              multiple directions. Whether a job calls for a single replacement
+              part, a structural assembly, a modified piece of equipment, or
+              something built from the ground up, the focus remains on
+              understanding the requirements and producing work that serves its
+              intended purpose.
             </p>
 
             <p>
@@ -112,15 +105,15 @@ export default function Home() {
             <h2>A versatile shop for practical work.</h2>
             <p>
               Parker Welding takes on a wide variety of metalworking projects,
-              combining hands-on fabrication experience with the capabilities
-              of both manual and CNC machining. This range makes it possible to
-              handle individual operations as well as projects that require
-              several processes working together.
+              combining hands-on fabrication experience with practical welding
+              and repair work. This range makes it possible to handle individual
+              operations as well as projects that require several steps
+              working together.
             </p>
             <p>
-              From welding and cutting to machining, fitting, assembly, and
-              repair, the emphasis is on capable workmanship, attention to
-              detail, and getting the finished job right.
+              From welding and cutting to fitting, assembly, and repair, the
+              emphasis is on capable workmanship, attention to detail, and
+              getting the finished job right.
             </p>
           </div>
 
@@ -211,7 +204,7 @@ export default function Home() {
               <h2>Have a project in mind?</h2>
 
               <p>
-                Whether you need something fabricated, machined, repaired, or
+                Whether you need something fabricated, welded, repaired, or
                 modified, get in touch to discuss the project and its
                 requirements.
               </p>
@@ -222,7 +215,7 @@ export default function Home() {
                   display: "flex",
                   flexDirection: "column",
                   alignItems: "flex-start",
-                  gap: "28px",
+                  gap: "20px",
                   marginTop: "32px",
                 }}
               >
@@ -236,6 +229,18 @@ export default function Home() {
                   }}
                 >
                   (850) 457-3511
+                </a>
+
+                <a
+                  href="mailto:parkerweldingllc@gmail.com"
+                  style={{
+                    color: "var(--text)",
+                    fontSize: "15px",
+                    lineHeight: 1.8,
+                    textDecoration: "none",
+                  }}
+                >
+                  parkerweldingllc@gmail.com
                 </a>
 
                 <p
